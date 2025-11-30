@@ -1,6 +1,5 @@
 #include <iostream>
 #include <string> // Required for std::string type
-
 // Level 1: Person (Base Class)
 class Person {
 protected:
